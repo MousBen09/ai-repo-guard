@@ -9,7 +9,7 @@ A zero-dependency Python CLI tool that audits local repositories for:
 
 Clone the repository (requires Python 3.8+):
 
-    git clone https://github.com/YOUR_USERNAME/ai-repo-guard.git
+    git clone https://github.com/MousBen09/ai-repo-guard.git
     cd ai-repo-guard
 
 ## Usage
